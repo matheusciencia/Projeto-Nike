@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Noto Sans", sans-serif;
+}
+
+body {
+    background: #ccee66;
+    color: white;
+    padding: 20px 100px;
+    height: 100vh;
+    overflow: hidden;
+}
+
+body::before {
+    content: '';
+    background: #222222;
+    width: 100%;
+    height: 120%;
+    position: absolute;
+    top: 0;
+    right: 500px;
+    transform: rotate(-70deg);
+}
+
+body::after {
+    content: 'Nike';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: black;
+    font-size: 200px;
+    font-weight: bold;
+    transform: translate(-50%, -50%);
+    opacity: 0.5;
+
+}
+
+.nike-logo {
+    width: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+h4 {
+    font-size: 30px;
+    font-weight: 300;
+}
+
+h1 {
+    font-size: 80px;
+    margin: 10px 0;
+    line-height: 70px;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.button-carrinho {
+    cursor: pointer;
+    background: #a3be52;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    color: black;
+    font-weight: 600;
+    transition: 0.5s;
+}
+
+.button-carrinho:hover {
+    opacity: 0.8
+}
+
+.button-carrinho:active {
+    opacity: 0.5;
+}
+
+.nike-shoe {
+    width: 700px;
+    transform: rotate(-25deg);
+    filter: drop-shadow(30px 45px 40px #161616);
+    transition: 1s;
+}
+
+.change-effect {
+    opacity: 0;
+    transform: rotate(-25deg) translateY(-30px);
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 75%;
+    margin-top: 50px;
+    position: relative;
+    z-index: 1;
+}
+
+.container-left {
+    max-width: 500px;
+}
+
+.buttons-box {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 30px;
+}
+
+.button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.button:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px 10px rgba(0, 0, 0, 0.3);
+    opacity: 0.8;
+}
+
+.button:active {
+    opacity: 0.6;
+}
+
+.verde {
+    background: #ccee66;
+}
+
+.azul {
+    background: #58cced;
+}
+
+.rosa {
+    background: #ff9eb5;
+}
